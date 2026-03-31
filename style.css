@@ -1,0 +1,299 @@
+@font-face {
+    font-family:'Chronicle Display' ;
+    src: url(./font/chronicledisplay-roman1.otf);
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family:'Gilroy' ;
+    src: url(./font/Gilroy-Light.otf);
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family:'Gilroy' ;
+    src: url(./font/Gilroy-ExtraBold.otf);
+    font-weight: 800;
+    font-style: normal;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Gilroy;
+    background-color:  #0B1D26;
+    color: #ffffff;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+ul{
+    list-style: none;
+}
+h1{
+    font-family: Chronicle Display;
+    font-weight: 600;
+    font-size: 88px;
+    line-height: 100px;
+    text-transform: capitalize;
+    color:#ffffff; 
+}
+h2{
+     font-family: Chronicle Display;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 100px;
+    text-transform: capitalize;
+    color:#ffffff;
+}
+p{
+    font-family: Gilroy;
+    font-size: 18px;
+    line-height: 32px;
+}
+
+header{
+    font-size: 18px;
+
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+nav{
+   display: flex;
+    justify-content: space-between; /* Равномерное распределение */
+    align-items: center;
+    
+    width: 100%;
+    padding: 64px 80px; /* Отступы от краев */
+    
+    font-size: 18px;
+    
+    /* Убираем лишнее */
+    position: relative; /* Вместо absolute */
+    top: 0;
+    left: 0;
+}
+.slider_left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    position: absolute;
+    top: 359px;
+    left: 80px;
+}
+.slider_left li:first-child{
+    rotate: -90deg;
+    margin-bottom: 24px;
+}
+
+
+.slider_right{
+    position: fixed;
+   top: 342px;
+   left: 1763px;
+
+display: flex;
+flex-direction: column;
+gap: 40px;
+align-items: end;
+}
+.progress_container{ 
+    position: fixed;
+   top: 350px;
+   left: 1850px;
+   
+   height:0%; /* Толщина полосы */
+   width: 3px; /* Длина полосы */
+    background: #ffffff;
+    opacity: 50%;
+    
+    /* Вертикальное размещение */
+    transform: rotate(90deg) translateX(-100%); /* Поворот и смещение */
+    transform-origin: left top; /* Точка поворота */
+}
+progress{
+    height: 14px;
+    background-color: #a8a8a8;
+}
+progress::-webkit-progress-value{
+    background-color: #575555;
+};
+
+
+
+
+.shapka{
+    display: flex;
+    gap: 40px;
+}
+.account{
+    display: flex;
+    gap: 8px;
+}
+.layers{
+/* BG Hero */
+z-index: 2;
+
+position: absolute;
+width: 100%;
+height:120vh;
+left: 0px;
+top: 0px;
+
+background: linear-gradient(330.24deg, rgba(11, 29, 38, 0) 31.06%, #0B1D26 108.93%);
+}
+
+.layers_one{
+position: absolute;
+width: 100%;
+height: 1422px;
+top: 464px;
+z-index: 3;
+
+background: url(./img/gora.png);
+background-repeat: no-repeat;
+}
+ 
+
+.layers_two{
+position: absolute;
+width: 100%;
+height: 926px;
+left: 0px;
+top: 768px;
+z-index: 4;
+
+background: url(./img/ovrag.png);
+background-repeat: repeat-y;
+}
+
+/* HG */
+.layers_three{position: absolute;
+width: 100%;
+height: 1422px;
+top: -464px;
+
+z-index: 1;
+
+background: url(./img/nebo.png);
+background-repeat: no-repeat;
+
+}
+
+.layers_niz{
+position: absolute;
+z-index: 5;
+width: 100%;
+height: 700px;
+left: 0px;
+top: 1200px;
+
+background: linear-gradient(180deg, rgba(11, 29, 38, 0) 0%, #0B1D26 61.38%);
+
+}
+
+.first_center{
+    position: relative;
+
+    margin: 341px 470px 659px 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.hiking{
+    color: #FBD784;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+.hiking:before{
+    content: '';
+    display: inline-block;
+    background-image: url(./img/Rectangle\ 2.1.svg);
+    width: 72px;
+    height: 2px;
+    margin:10px 32px 10px 0px;
+}
+#main{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 200px;    
+    padding: 0px 229px 120px;
+    
+}
+.container_left, .container_right{
+    display: flex;
+
+    position: relative;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    padding: 140px 114px 141px 150px;
+}
+.container_right{
+    flex-direction: row-reverse;
+}
+.orange{
+    color: #FBD784;
+}
+.number{
+position: absolute;
+display: inline-block;
+
+color: #ffffff;
+font-size: 240px;
+font-weight: 800;
+line-height: 240px;
+opacity: 0.1;
+
+}
+.two{
+top: 38px;
+left: 680px;
+}
+.one , .three{
+top: 38px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+}
+.zagolovok{
+    color: #FBD784;
+    font-family: Gilroy;
+    font-size: 24px;
+    line-height: 32px;
+}
+.footer_menu{
+    display: flex;
+    gap: 212px;
+}
+.footer_menu ul li{
+padding-bottom: 16px;
+}
+.finaly{
+    margin-right: 50px;
+}
+.finaly p{
+    margin:24px 0px 0px 0px;
+}
+#inf{
+    opacity: 50%;
+    margin-top:122px;
+}
+
+
+.first_center,header,#main > * {
+    z-index: 10;
+}
